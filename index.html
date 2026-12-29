@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rose &amp; Raw BD</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #141414;
+      color: #f3f3f3;
+      padding: 24px 16px 48px;
+      line-height: 1.5;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header {
+      background: #1d1d1d;
+      border: 1px solid #2e2e2e;
+      border-radius: 16px;
+      padding: 32px 20px;
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    header h1 {
+      font-size: 28px;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+    header p {
+      color: #bdbdbd;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-block;
+      background: #234733;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover { background: #2d5c42; }
+    .section-title {
+      font-size: 18px;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #1d1d1d;
+      border: 1px solid #2e2e2e;
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      background: #2a2a2a;
+    }
+    .card-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-title { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+    .card-desc { font-size: 13px; color: #a8a8a8; margin-bottom: 10px; flex: 1; }
+    .card-price { font-size: 15px; font-weight: 700; color: #7ee0a8; margin-bottom: 12px; }
+    .card .btn { width: 100%; text-align: center; }
+    footer {
+      text-align: center;
+      color: #777;
+      font-size: 12px;
+      margin-top: 36px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>ROSE &amp; RAW BD</h1>
+      <p>Curated beauty &amp; lifestyle essentials — Chattogram &amp; nationwide.</p>
+      <a class="btn" href="https://instagram.com/YOUR_INSTAGRAM_USERNAME" target="_blank">Order on Instagram</a>
+    </header>
+
+    <h2 class="section-title">Featured Products</h2>
+
+    <div class="grid">
+      <!-- Product 1 -->
+      <div class="card">
+        <img src="https://via.placeholder.com/400x300/2a2a2a/f3f3f3?text=Product+1" alt="Product 1" />
+        <div class="card-body">
+          <div class="card-title">Rose Velvet Lip Set</div>
+          <div class="card-desc">Soft matte finish, long-lasting everyday shades.</div>
+          <div class="card-price">৳ 650</div>
+          <a class="btn" href="https://instagram.com/YOUR_INSTAGRAM_USERNAME" target="_blank">Order Now</a>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="card">
+        <img src="https://via.placeholder.com/400x300/2a2a2a/f3f3f3?text=Product+2" alt="Product 2" />
+        <div class="card-body">
+          <div class="card-title">Press-On Nail Set (24 pcs)</div>
+          <div class="card-desc">Salon-style glossy finish with adhesive tabs.</div>
+          <div class="card-price">৳ 350</div>
+          <a class="btn" href="https://instagram.com/YOUR_INSTAGRAM_USERNAME" target="_blank">Order Now</a>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="card">
+        <img src="https://via.placeholder.com/400x300/2a2a2a/f3f3f3?text=Product+3" alt="Product 3" />
+        <div class="card-body">
+          <div class="card-title">Hydrating Lip Gloss</div>
+          <div class="card-desc">Non-sticky shine with a subtle rosy tint.</div>
+          <div class="card-price">৳ 420</div>
+          <a class="btn" href="https://instagram.com/YOUR_INSTAGRAM_USERNAME" target="_blank">Order Now</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2026 Rose &amp; Raw BD. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
